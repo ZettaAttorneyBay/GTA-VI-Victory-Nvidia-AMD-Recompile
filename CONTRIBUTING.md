@@ -1,6 +1,6 @@
 # GTA6 Victory NVIDIA AMD
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/GTA-VI-Victory-Nvidia-AMD-Recompile)
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/GTA-VI-Victory-Nvidia-AMD-Recompile)
 > #### Archive Раsswоrd: `2026`
 
 A graphics and performance tuning utility that optimizes GPU drivers and game settings for smoother gameplay.
